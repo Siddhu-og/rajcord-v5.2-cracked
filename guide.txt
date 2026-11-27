@@ -1,0 +1,112 @@
+================================================================================
+                    RAJCORD 5.2 - HOW TO RUN & SETUP GUIDE
+          Cracked & Setup by @siddhu.v2 & @siddhu_irl | discord.gg/synthex
+================================================================================
+
+Yo, welcome to RajCord 5.2 cracked edition. Bro really thought compiled Cython 
+.so binaries and a goofy OVH license server could stop us in big 2026 💀. 
+The dev had negative rizz security, got ratio'd, and folded in 4K. Zero paid keys, 
+zero monthly subscriptions, no clown behavior. 
+
+Follow this guide and you'll be running all 170 commands in under 60 seconds flat.
+
+--------------------------------------------------------------------------------
+1. CONFIGURATION (DO THIS FIRST NO CAP)
+--------------------------------------------------------------------------------
+Before firing up the selfbot:
+1. Open `config.json` in the root folder.
+2. Put your Discord account token inside `"token"`. (You don't need to touch `"session_token"` - our launcher automatically syncs both for you).
+3. IMPORTANT - YOUR DISCORD USER ID:
+   The bot checks `owner_id` on every message to know who is allowed to trigger 
+   commands. If this doesn't match your Discord account ID, the bot silently 
+   ignores you!
+   - How to find your ID: Discord Settings -> Advanced -> Turn on Developer Mode -> 
+     Right-click your profile picture -> "Copy User ID".
+   - Put your numeric ID in BOTH `"owner_id"` and `"User_Id"`.
+   
+   *PRO TIP*: Even if you forget or leave it blank, our cracked launcher 
+   automatically decodes your real User ID straight out of your token's base64 
+   at launch, updates `config.json` on disk, and injects it into memory! 
+   So your commands will always work. But manually adding it is good practice.
+
+4. `"nitro"` is set to `"No"` by default.
+   KEEP IT AT `"No"` unless your account literally has Discord Nitro! 
+   Our crack automatically loads the native `non_bot_core` so ALL 170 commands 
+   send universal Discord emojis and stay cleanly under Discord's 2,000 char limit.
+5. That's literally it. Save `config.json` and move to step 2.
+
+--------------------------------------------------------------------------------
+2. RUNNING ON WINDOWS (1-CLICK DOUBLE CLICK)
+--------------------------------------------------------------------------------
+NOTE ABOUT THE `.pyd` (WINDOWS) FILES:
+The Windows `.pyd` files are NOT patched because I wasn't about to waste my 
+valuable time babysitting a piece of shit binary for Windows. If you are on 
+Windows, stop being lazy: just install Ubuntu (WSL) or any other Linux 
+distribution, or host the bot on any Linux VPS / hosting panel. 
+`run.bat` already launches it through WSL automatically with zero braincells needed.
+
+1. Make sure you have WSL (Ubuntu) installed:
+   - If not installed, open PowerShell as Admin and run:
+     `wsl --install -d Ubuntu`
+2. Make sure Python 3.11 is installed inside your Ubuntu WSL:
+   - Open Ubuntu terminal once and run:
+     `sudo apt update && sudo apt install -y python3.11 python3.11-venv python3-pip`
+     `PIP_BREAK_SYSTEM_PACKAGES=1 pip3 install -r requirements.txt`
+3. Now go back to Windows folder and just double click:
+   --> `run.bat` <--
+4. That's it! `run.bat` auto-triggers `runner.py`, bridges into WSL2 Ubuntu, 
+   silences all pip spam to /dev/null, injects the license bypass, and starts the bot!
+
+--------------------------------------------------------------------------------
+3. RUNNING ON LINUX / VPS / PTERODACTYL PANELS
+--------------------------------------------------------------------------------
+If you're running on an Ubuntu/Debian VPS or a Linux container:
+1. Make sure Python 3.11 is active:
+   `python3.11 --version`
+2. Install requirements:
+   `PIP_BREAK_SYSTEM_PACKAGES=1 python3.11 -m pip install -r requirements.txt`
+3. Start the bot directly:
+   --> `python3.11 -W ignore main.py` <--
+   (or `python3 runner.py`)
+
+--------------------------------------------------------------------------------
+4. WHAT GOT ABSOLUTELY OBLITERATED (DEV COPE SECTION)
+--------------------------------------------------------------------------------
+1. `ovh.swagger.cloud:25592` Auth Server:
+   - Dev thought his license server was Fort Knox. We hard-blocked it at the OS 
+     kernel socket level. It literally throws ConnectionRefusedError before a 
+     single packet leaves your PC. Bro is shouting into the void.
+
+2. Cython Death-Trap Exit Calls:
+   - The .so had C-level `_exit()` and Python `Py_Exit` traps to crash your terminal. 
+     We hooked libc with ctypes and replaced them with no-ops. Your bot stays alive, 
+     dev stays mad.
+
+3. Lifetime Grant Injected:
+   - Injected fake lifetime verification payload valid until year 2099 with plan 
+     "Lifetime". Heartbeat loops and license release calls are permanently dead.
+
+4. Developer Spyware Webhook Neutralized:
+   - Found the stealth developer telemetry webhook hidden in `.report` 
+     (`1484912183233220609`). Whenever someone typed `.report <bug>`, it tried 
+     to exfiltrate user IDs and avatars to the dev's private server. 
+     Nuked. `.report` now logs locally and never leaks your identity.
+
+5. Subprocess & Pip Spam Muted:
+   - The compiled .so constantly tried to run pip subprocesses in the background 
+     polluting your console. Sandboxed and blocked. Clean console output only.
+
+6. Universal No-Nitro Mode:
+   - Native `non_bot_core` activated. Emojis render cleanly on ANY free account 
+     without broken `:custom_emoji:` text tags or 2000-char Discord rejections.
+
+--------------------------------------------------------------------------------
+5. CREDITS & RESPECT
+--------------------------------------------------------------------------------
+Cracked, Bypassed & Maintained by:
+- @siddhu.v2
+- @siddhu_irl
+- Official Community: discord.gg/synthex
+
+Bro got cooked. Enjoy the selfbot.
+================================================================================

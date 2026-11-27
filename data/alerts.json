@@ -1,0 +1,18 @@
+{
+    "webhooks": {
+        "mention": "",
+        "keyword": "",
+        "roleping": ""
+    },
+    "mentionalert": {
+        "enabled": false
+    },
+    "keywordalert": {
+        "enabled": true,
+        "words": []
+    },
+    "rolepingalert": {
+        "enabled": true,
+        "roles": []
+    }
+}

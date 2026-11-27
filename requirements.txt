@@ -1,0 +1,17 @@
+discord-py-self
+aiohttp
+requests
+colorama
+Flask
+pystyle
+beautifulsoup4
+pyfiglet
+openai
+python-dateutil
+googletrans
+qrcode
+image
+google-genai
+Pillow
+mcstatus
+PyNaCl

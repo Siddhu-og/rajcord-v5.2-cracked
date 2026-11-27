@@ -1,0 +1,15 @@
+{
+    "settings": {
+        "enabled": false,
+        "webhook_url": "",
+        "check_interval": 8,
+        "required_confirmations": 1,
+        "max_initial_tx_age_minutes": 20
+    },
+    "price_cache": {
+        "usd": null,
+        "last_fetch": 0
+    },
+    "watch_addresses": [],
+    "seen_txs": {}
+}

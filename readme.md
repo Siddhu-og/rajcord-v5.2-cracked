@@ -48,19 +48,16 @@ Imagine charging people monthly for a Discord selfbot and locking it behind a go
 ### Step 1 — Add Your Token & User ID
 
 1. Open `config.json` in the main folder.
-2. Put your Discord account token inside `"token"` and `"session_token"`.
-3. Put your numeric Discord User ID inside `"owner_id"` and `"User_Id"`.
-   > **Note:** The bot verifies `owner_id` on every incoming message. If this doesn't match your account, commands will not respond!  
-   > 💡 **Auto-ID Feature:** Our cracked launcher automatically decodes your real User ID from your token's base64 at startup and auto-saves it into `config.json` for you, but manually setting it is recommended.
+2. Put your Discord account token inside `"token"`. (You don't need to touch `"session_token"` — the cracked launcher automatically mirrors it).
+3. (Optional) Put your numeric Discord User ID inside `"owner_id"` and `"User_Id"`.
+   > **Note:** The bot verifies `owner_id` on every incoming message.  
+   > 💡 **Auto-ID Feature:** Our cracked launcher automatically decodes your real User ID from your token's base64 at startup and auto-saves it into `config.json` for you, so even if you leave it blank, commands will respond to your account immediately!
 4. Keep `"nitro": "No"` for clean universal emoji mode.
 5. Save the file.
 
 ```json
 {
     "token": "YOUR_DISCORD_TOKEN_HERE",
-    "session_token": "YOUR_DISCORD_TOKEN_HERE",
-    "owner_id": "YOUR_DISCORD_USER_ID",
-    "User_Id": "YOUR_DISCORD_USER_ID",
     "prefix": ".",
     "nitro": "No"
 }
@@ -101,7 +98,7 @@ python3.11 -W ignore main.py
 
 ---
 
-### Step 3 — 
+### Step 3 — Profit
 
 Once you see the startup banner:
 ```text
@@ -113,6 +110,26 @@ Once you see the startup banner:
 ═══════════════════════════════════════════════════════
 ```
 Type `.help` in any channel or DM to see the full menu.
+
+---
+
+## 🚨 Why The Developer Is In Absolute Shambles
+
+```
+Dev: "I will compile my bot with Cython so nobody can read my code!"
+Us: *Loads .so into Python memory directly and extracts the bot object*
+
+Dev: "I will kill the process with C-level _exit() if the license is bad!"
+Us: *Hooks libc with ctypes and turns _exit() into a no-op*
+
+Dev: "I will make the bot ping ovh.swagger.cloud:25592 every 5 minutes!"
+Us: *Blocks domain in socket.getaddrinfo and returns fake HTTP 200 OK with lifetime plan*
+
+Dev: "I will secretly log users through .report with a hidden webhook!"
+Us: *Finds webhook, intercepts it in memory, and silences it*
+
+Result: Dev is cooked. The bot is free. 💀
+```
 
 ---
 
