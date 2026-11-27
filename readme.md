@@ -1,10 +1,16 @@
-[![Latest Release](https://img.shields.io/badge/Release-RajCord%20v5.2%20Cracked-brightgreen)](https://discord.gg/synthex)
-[![Python](https://img.shields.io/badge/Python-3.11-blue)](https://python.org)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20WSL2-orange)](https://discord.gg/synthex)
-[![Discord](https://img.shields.io/badge/Discord-discord.gg%2Fsynthex-5865F2)](https://discord.gg/synthex)
-[![License](https://img.shields.io/badge/DRM-Obliterated%20%F0%9F%92%80-red)](https://discord.gg/synthex)
+<div align="center">
+
+[![Latest Release](https://img.shields.io/badge/Release-RajCord%20v5.2%20Cracked-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20WSL2-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord)
+[![Discord](https://img.shields.io/badge/Discord-discord.gg%2Fsynthex-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/synthex)
+[![License](https://img.shields.io/badge/DRM-Obliterated%20%F0%9F%92%80-FF1744?style=for-the-badge)](https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord)
 
 # 👑 RajCord 5.2 — Fully Cracked & Bypassed Edition
+
+[![Download Latest Release](https://img.shields.io/badge/🚀_DOWNLOAD_RELEASE-RajCord_v5.2_Zip-00E676?style=for-the-badge&logo=github&logoColor=black&labelColor=white)](https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord)
+
+</div>
 
 > ⚡ **The developer thought his compiled Cython `.so` binaries were uncrackable in big 2026. He got completely cooked in 4K 60FPS.**  
 > 💀 Full DRM stripped, OVH Swagger license server sent to the shadow realm, developer telemetry spyware nuked, universal emojis enabled, and all 170 commands fully unlocked.  
@@ -44,6 +50,15 @@ Imagine charging people monthly for a Discord selfbot and locking it behind a go
 ---
 
 ## 🛠️ Setup & Usage Guide
+
+### 📦 Direct Download
+Grab the latest pre-packaged release directly from GitHub:
+
+[![Download Release Zip](https://img.shields.io/badge/⬇️_Download_Release_Archive-RajCord_v5.2-blue?style=for-the-badge&logo=github)](https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord)
+
+🔗 **Direct Link:** [https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord](https://github.com/Siddhu-og/rajcord-v5.2-cracked/releases/tag/RajCord)
+
+---
 
 ### Step 1 — Add Your Token & User ID
 
