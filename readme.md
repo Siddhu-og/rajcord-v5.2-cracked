@@ -101,7 +101,7 @@ python3.11 -W ignore main.py
 
 ---
 
-### Step 3 — Profit
+### Step 3 — 
 
 Once you see the startup banner:
 ```text
@@ -113,26 +113,6 @@ Once you see the startup banner:
 ═══════════════════════════════════════════════════════
 ```
 Type `.help` in any channel or DM to see the full menu.
-
----
-
-## 🚨 Why The Developer Is In Absolute Shambles
-
-```
-Dev: "I will compile my bot with Cython so nobody can read my code!"
-Us: *Loads .so into Python memory directly and extracts the bot object*
-
-Dev: "I will kill the process with C-level _exit() if the license is bad!"
-Us: *Hooks libc with ctypes and turns _exit() into a no-op*
-
-Dev: "I will make the bot ping ovh.swagger.cloud:25592 every 5 minutes!"
-Us: *Blocks domain in socket.getaddrinfo and returns fake HTTP 200 OK with lifetime plan*
-
-Dev: "I will secretly log users through .report with a hidden webhook!"
-Us: *Finds webhook, intercepts it in memory, and silences it*
-
-Result: Dev is cooked. The bot is free. 💀
-```
 
 ---
 
