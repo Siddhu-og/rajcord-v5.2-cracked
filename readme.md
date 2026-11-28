@@ -154,6 +154,7 @@ Cracked, patched, and freed by:
 
 - **@siddhu.v2**
 - **@siddhu_irl**
+- **@.klp_**
 - **Official Discord Community:** [discord.gg/synthex](https://discord.gg/synthex)
 
 ---
